@@ -11,10 +11,10 @@ First, we have a few requirements:
   * Luck
 
 Ok, now that we have that down, here we go:
-1. Download the current source code from the source tab of this site
-2. Open a Command Processor (cmd on windows, or a terminal on UNIX-Like Computer)
-3. Navigate to the folder (CD works wonders!)
-4. Type "nasm kernel.asm -o kernel.bin"
+  1. Download the current source code from the source tab of this site
+  2. Open a Command Processor (cmd on windows, or a terminal on UNIX-Like Computer)
+  3. Navigate to the folder (CD works wonders!)
+  4. Type "nasm kernel.asm -o kernel.bin"
 
 This should assemble the kernel and create a new binary called kernel.bin.
 
